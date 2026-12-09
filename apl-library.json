@@ -1,20 +1,20 @@
 {
-  "name": "pylibmc",
-  "package": "pylibmc",
-  "version": "1.0.0",
-  "title": "مكتبة pylibmc — مكتبة pylibmc للغة APL للغة APL",
-  "description": "مكتبة pylibmc للغة APL. كلمات عربية للغة APL تلف حزمة pylibmc.",
-  "entry": "pylibmc_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pylibmc"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pylibmc"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pylibmc"
+ "name": "pylibmc",
+ "package": "pylibmc",
+ "version": "1.0.0",
+ "title": "مكتبة pylibmc للغة APL",
+ "description": "مكتبة pylibmc للغة APL. كلمات عربية للغة APL تلف حزمة pylibmc.",
+ "entry": "pylibmc_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pylibmc"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pylibmc"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pylibmc"
 }
